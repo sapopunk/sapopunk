@@ -1,16 +1,22 @@
-## Hi there 👋
+# Sobre mí 👋
 
-<!--
-**sapopunk/sapopunk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
+
+  Juntar plata para ls biti
 - 🌱 I’m currently learning ...
+
+ Github, cursos para ell cv
 - 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+
+  proyectos de la facu
 - 💬 Ask me about ...
-- 📫 How to reach me: ...
+
+  bts
 - 😄 Pronouns: ...
+
+  ella
 - ⚡ Fun fact: ...
+
+  pensé que no me gustaba programar
 -->
